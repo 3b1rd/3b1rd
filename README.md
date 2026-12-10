@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="terminal-winter.svg" width="520" alt="3b1rd: Linux, Bash, Python, Go, Rust, Docker, embedded, RF & SDR">
+  <img src="terminal-winter-animated.svg" width="520" alt="3b1rd: Linux, Bash, Python, Go, Rust, Docker, embedded, RF & SDR">
 </p>
 
 <p align="center">
